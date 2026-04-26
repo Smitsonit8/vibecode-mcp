@@ -1,0 +1,10 @@
+{
+  "name": "vibecode-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal MCP server for VibeCode API and AI models",
+  "bin": {
+    "mcp-vibe-api": "./server.js"
+  },
+  "type": "module"
+}
